@@ -3,6 +3,8 @@
 
 # 🧠 Turkish Nested Chunking with CRFs
 
+🌐 **Documentation:** [English](README.md) | [Türkçe](README.tr.md)
+
 ### Natural Language Processing · Sequence Labeling · Model Evaluation
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
