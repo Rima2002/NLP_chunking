@@ -3,7 +3,7 @@
 
 # 🧠 Turkish Nested Chunking with CRFs
 
-🌐 **Documentation:** [English](README.md) | [Türkçe](README.tr.md)
+🌐 **Documentation:** [English](README.en.md) | [Türkçe](README.md)
 
 ### Natural Language Processing · Sequence Labeling · Model Evaluation
 
