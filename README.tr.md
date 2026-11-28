@@ -1,5 +1,7 @@
 # Türkçe Nested Chunking Projesi
 
+🌐 **Dokümantasyon:** [English](README.en.md) | [Türkçe](README.tr.md)
+
 Bu proje, Türkçe cümlelerde isim öbekleri (NP), eylem öbekleri (VP), zarf
 öbekleri (ADVP), iç içe geçen ilgi cümlecikleri (RELCL) ve tümleç
 cümleciklerini (COMPCL) etiketlemek için hazırlanmıştır.
